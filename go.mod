@@ -39,6 +39,6 @@ require (
 	webtyp.com/svg v0.3.43 // indirect
 	webtyp.com/time v0.6.7 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
-	webtyp.com/view v0.6.95 // indirect
+	webtyp.com/view v0.6.96 // indirect
 	webtyp.com/widget v0.6.53 // indirect
 )
