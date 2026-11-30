@@ -18,7 +18,7 @@ func TestServerEmptyInProduction(t *testing.T) {
 
 func TestMenuEmptyInProduction(t *testing.T) {
 	tools := devtools.Menu()
-	if tools.API != nil || tools.Database != nil {
-		t.Fatalf("devtools.Menu() in production gave API=%v, Database=%v, want nil for both", tools.API, tools.Database)
+	if len(tools.Screens) != 0 || tools.ViewAs != nil {
+		t.Fatalf("devtools.Menu() in production gave %d screens and ViewAs=%v, want none", len(tools.Screens), tools.ViewAs)
 	}
 }

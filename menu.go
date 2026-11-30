@@ -3,6 +3,7 @@
 package devtools
 
 import (
+	"webtyp.com/layout"
 	"webtyp.com/layout/apiexplorer"
 	appmenu "webtyp.com/layout/app"
 	"webtyp.com/layout/schemaview"
@@ -14,8 +15,7 @@ import (
 func Menu() appmenu.Tools {
 	registerMemStats()
 	return appmenu.Tools{
-		API:      apiexplorer.FromServer(),
-		Database: schemaview.FromServer(),
-		ViewAs:   &appmenu.ViewAsConfig{},
+		Screens: []layout.DevScreen{apiexplorer.Screen(apiexplorer.FromServer()), schemaview.Screen(schemaview.FromServer())},
+		ViewAs:  &appmenu.ViewAsConfig{},
 	}
 }
