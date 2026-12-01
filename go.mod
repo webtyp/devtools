@@ -16,7 +16,7 @@ require (
 	webtyp.com/color v0.1.2 // indirect
 	webtyp.com/components v0.8.81 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.21 // indirect
+	webtyp.com/crud v0.0.22 // indirect
 	webtyp.com/css v0.4.35 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/dom v0.13.34 // indirect
