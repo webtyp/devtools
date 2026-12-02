@@ -33,7 +33,7 @@ require (
 	webtyp.com/input v0.2.4 // indirect
 	webtyp.com/lang v0.1.22 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/rpc v0.2.31 // indirect
+	webtyp.com/rpc v0.2.32 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/svg v0.3.43 // indirect
