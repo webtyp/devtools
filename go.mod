@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.59
 	webtyp.com/erd v0.0.16
 	webtyp.com/json v0.5.40
-	webtyp.com/layout v0.3.147
+	webtyp.com/layout v0.3.149
 	webtyp.com/model v0.2.29
 	webtyp.com/router v0.5.14
 )
@@ -40,6 +40,6 @@ require (
 	webtyp.com/svg v0.3.43 // indirect
 	webtyp.com/time v0.6.7 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
-	webtyp.com/view v0.6.99 // indirect
+	webtyp.com/view v0.6.101 // indirect
 	webtyp.com/widget v0.6.58 // indirect
 )
