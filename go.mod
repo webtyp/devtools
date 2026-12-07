@@ -12,6 +12,7 @@ require (
 )
 
 require (
+	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
@@ -29,9 +30,10 @@ require (
 	webtyp.com/filetype v0.1.3 // indirect
 	webtyp.com/fmt v1.0.5 // indirect
 	webtyp.com/font v0.0.5 // indirect
-	webtyp.com/form v0.4.85 // indirect
+	webtyp.com/form v0.4.87 // indirect
 	webtyp.com/html v0.0.36 // indirect
 	webtyp.com/icons v0.0.48 // indirect
+	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/input v0.2.9 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
