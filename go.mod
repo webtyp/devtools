@@ -46,5 +46,5 @@ require (
 	webtyp.com/unixid v0.3.1 // indirect
 	webtyp.com/view v0.6.118 // indirect
 	webtyp.com/widget v0.6.60 // indirect
-	webtyp.com/widgetstyle v0.0.2 // indirect
+	webtyp.com/widgetstyle v0.0.4 // indirect
 )
