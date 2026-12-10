@@ -7,7 +7,7 @@ require (
 	webtyp.com/erd v0.0.65
 	webtyp.com/json v0.5.40
 	webtyp.com/layout v0.3.177
-	webtyp.com/model v0.2.33
+	webtyp.com/model v0.2.34
 	webtyp.com/router v0.5.23
 )
 
