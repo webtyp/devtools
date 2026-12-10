@@ -22,6 +22,7 @@ require (
 	webtyp.com/crud v0.0.42 // indirect
 	webtyp.com/css v0.4.39 // indirect
 	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/document v0.0.3 // indirect
 	webtyp.com/dom v0.13.39 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
@@ -46,7 +47,7 @@ require (
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/unixid v0.3.6 // indirect
-	webtyp.com/view v0.6.118 // indirect
+	webtyp.com/view v0.6.121 // indirect
 	webtyp.com/widget v0.6.60 // indirect
 	webtyp.com/widgetstyle v0.0.4 // indirect
 )
