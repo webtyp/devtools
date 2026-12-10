@@ -36,7 +36,7 @@ require (
 	webtyp.com/html v0.0.36 // indirect
 	webtyp.com/icons v0.0.55 // indirect
 	webtyp.com/image v0.1.30 // indirect
-	webtyp.com/input v0.2.15 // indirect
+	webtyp.com/input v0.2.16 // indirect
 	webtyp.com/js v0.1.12 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
