@@ -1,4 +1,4 @@
-//go:build dev && !wasm
+//go:build dev
 
 // Package devtools gives an app's development build its tools: the database diagram and the API route table on the
 // server, and their screens in the menu. Built without -tags dev, every function returns nothing.
