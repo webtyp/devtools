@@ -8,7 +8,7 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/layout v0.3.176
 	webtyp.com/model v0.2.33
-	webtyp.com/router v0.5.22
+	webtyp.com/router v0.5.23
 )
 
 require (
