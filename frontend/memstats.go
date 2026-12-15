@@ -1,6 +1,6 @@
-//go:build dev && wasm
+//go:build dev
 
-package devtools
+package frontend
 
 import (
 	"runtime"

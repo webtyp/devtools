@@ -1,6 +1,6 @@
 //go:build !dev
 
-package devtools
+package frontend
 
 import appmenu "webtyp.com/layout/app"
 

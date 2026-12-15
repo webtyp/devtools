@@ -2,9 +2,9 @@
 
 ## Tag Pairs
 
-Every tool in this library is behind the `dev` build tag. This ensures that only development builds get development tools, and production builds carry none of them. The files come in pairs:
-- `server.go` (`dev && !wasm`) and `server_off.go` (`!dev && !wasm`)
-- `menu.go` (`dev`) and `menu_off.go` (`!dev`)
+Every tool in this library is behind the `dev` build tag, separated into `backend/` (server) and `frontend/` (browser). This ensures that only development builds get development tools, and production builds carry none of them, while `web/server` never pulls browser-only packages (`layout/app`, `syscall/js`). The files come in pairs:
+- `backend/server.go` (`dev`) and `backend/server_off.go` (`!dev`)
+- `frontend/menu.go` (`dev`), `frontend/memstats.go` (`dev`), and `frontend/menu_off.go` (`!dev`)
 
 The same exported names exist on both sides of each pair.
 

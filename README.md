@@ -17,6 +17,8 @@ Generated mains of every app call the tools unconditionally, but in production t
 
 ```go
 // web/server/main.go
+import devtools "webtyp.com/devtools/backend"
+
 func main() {
     if err := appkit.Server(config.App, config.Schema, devtools.Server(config.Schema)...); err != nil {
         log.Fatal(err)
@@ -26,6 +28,8 @@ func main() {
 
 ```go
 // web/browser/main.go
+import devtools "webtyp.com/devtools/frontend"
+
 func main() {
     appkit.Browser(config.App, devtools.Menu())
 }

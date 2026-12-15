@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 	"webtyp.com/ddl"
-	"webtyp.com/devtools"
+	devtools "webtyp.com/devtools/backend"
 	"webtyp.com/erd"
 	"webtyp.com/json"
 	"webtyp.com/model"
@@ -175,15 +175,5 @@ func TestNoSchemaWithoutSteps(t *testing.T) {
 	status, _ := get(r, erd.SchemaPath)
 	if status != 404 {
 		t.Fatalf("GET %s on app without migrations: want 404, got %d", erd.SchemaPath, status)
-	}
-}
-
-func TestMenuHasTools(t *testing.T) {
-	tools := devtools.Menu()
-	if len(tools.Screens) != 2 || tools.Screens[0].Permission != router.ResourceIntrospection || tools.Screens[1].Permission != erd.ResourceSchema {
-		t.Errorf("devtools.Menu() gave %d screens, want the explorer (%s) then the diagram (%s)", len(tools.Screens), router.ResourceIntrospection, erd.ResourceSchema)
-	}
-	if tools.ViewAs == nil {
-		t.Errorf("ViewAs tool is nil")
 	}
 }

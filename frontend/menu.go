@@ -1,6 +1,8 @@
 //go:build dev
 
-package devtools
+// Package frontend gives an app's development browser build its menu tools: API explorer, Database, and ViewAs.
+// Built without -tags dev, Menu returns no tools.
+package frontend
 
 import (
 	"webtyp.com/layout"

@@ -1,8 +1,8 @@
 //go:build dev
 
-// Package devtools gives an app's development build its tools: the database diagram and the API route table on the
-// server, and their screens in the menu. Built without -tags dev, every function returns nothing.
-package devtools
+// Package backend gives an app's development server its tools: the database diagram and the API route table.
+// Built without -tags dev, every function returns nothing.
+package backend
 
 import (
 	"webtyp.com/ddl"

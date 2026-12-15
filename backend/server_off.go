@@ -1,6 +1,6 @@
 //go:build !dev
 
-package devtools
+package backend
 
 import (
 	"webtyp.com/ddl"
