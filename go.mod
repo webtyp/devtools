@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.68
 	webtyp.com/erd v0.0.86
 	webtyp.com/json v0.5.40
-	webtyp.com/layout v0.3.194
+	webtyp.com/layout v0.3.195
 	webtyp.com/model v0.2.37
 	webtyp.com/router v0.5.28
 )
@@ -45,7 +45,7 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/media v0.0.53 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/preferences v0.0.33 // indirect
+	webtyp.com/preferences v0.0.34 // indirect
 	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/rpc v0.2.63 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
