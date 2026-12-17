@@ -3,10 +3,10 @@ module webtyp.com/devtools
 go 1.27.4
 
 require (
-	webtyp.com/ddl v0.0.67
-	webtyp.com/erd v0.0.85
+	webtyp.com/ddl v0.0.68
+	webtyp.com/erd v0.0.86
 	webtyp.com/json v0.5.40
-	webtyp.com/layout v0.3.191
+	webtyp.com/layout v0.3.194
 	webtyp.com/model v0.2.37
 	webtyp.com/router v0.5.28
 )
@@ -18,14 +18,14 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.20 // indirect
-	webtyp.com/components v0.8.100 // indirect
+	webtyp.com/components v0.8.102 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/crud v0.0.54 // indirect
+	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.44 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/document v0.0.7 // indirect
-	webtyp.com/dom v0.13.45 // indirect
+	webtyp.com/dom v0.13.46 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
@@ -35,7 +35,7 @@ require (
 	webtyp.com/fmt v1.0.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/form v0.4.95 // indirect
-	webtyp.com/gamepad v0.0.3 // indirect
+	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.36 // indirect
 	webtyp.com/icons v0.0.60 // indirect
 	webtyp.com/image v0.1.30 // indirect
@@ -45,15 +45,15 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/media v0.0.53 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/preferences v0.0.32 // indirect
+	webtyp.com/preferences v0.0.33 // indirect
 	webtyp.com/print v0.0.6 // indirect
-	webtyp.com/rpc v0.2.62 // indirect
+	webtyp.com/rpc v0.2.63 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
-	webtyp.com/storage v0.2.15 // indirect
+	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
-	webtyp.com/view v0.6.133 // indirect
+	webtyp.com/view v0.6.135 // indirect
 	webtyp.com/widget v0.6.61 // indirect
 	webtyp.com/widgetstyle v0.0.11 // indirect
 )
