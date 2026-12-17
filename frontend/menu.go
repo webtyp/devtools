@@ -13,7 +13,7 @@ import (
 
 // Menu is the "Developer tools" group of the menu: API explorer and Database.
 //
-// Example: browser.Run(config.App, screens.Browser, layoutapp.New(devtools.Menu()))
+// Example: browser.Run(config.App, config.Browser, layoutapp.New(devtools.Menu()))
 func Menu() appmenu.Tools {
 	registerMemStats()
 	return appmenu.Tools{
