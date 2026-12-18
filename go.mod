@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.68
 	webtyp.com/erd v0.0.86
 	webtyp.com/json v0.5.40
-	webtyp.com/layout v0.3.201
+	webtyp.com/layout v0.3.203
 	webtyp.com/model v0.2.37
 	webtyp.com/router v0.5.28
 )
@@ -16,13 +16,13 @@ require (
 	webtyp.com/backoff v0.2.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/components v0.8.103 // indirect
+	webtyp.com/components v0.8.104 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/document v0.0.7 // indirect
-	webtyp.com/dom v0.13.47 // indirect
+	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
@@ -30,10 +30,10 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/fmt v1.0.5 // indirect
-	webtyp.com/form v0.4.100 // indirect
+	webtyp.com/form v0.4.101 // indirect
 	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.42 // indirect
-	webtyp.com/icons v0.0.62 // indirect
+	webtyp.com/icons v0.0.63 // indirect
 	webtyp.com/image v0.1.35 // indirect
 	webtyp.com/input v0.2.20 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
@@ -42,7 +42,7 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/preferences v0.0.35 // indirect
 	webtyp.com/print v0.0.6 // indirect
-	webtyp.com/rpc v0.2.63 // indirect
+	webtyp.com/rpc v0.2.64 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
 	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.56 // indirect
